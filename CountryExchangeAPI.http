@@ -1,0 +1,6 @@
+@CountryExchangeAPI_HostAddress = http://localhost:5291
+
+GET {{CountryExchangeAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

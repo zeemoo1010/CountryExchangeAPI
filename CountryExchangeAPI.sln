@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36603.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CountryExchangeAPI", "CountryExchangeAPI.csproj", "{937AAD04-6C2A-4BB8-9322-8A87318AECAD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{937AAD04-6C2A-4BB8-9322-8A87318AECAD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{937AAD04-6C2A-4BB8-9322-8A87318AECAD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{937AAD04-6C2A-4BB8-9322-8A87318AECAD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{937AAD04-6C2A-4BB8-9322-8A87318AECAD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D41507D4-1A35-4D7F-B872-0444914AFA5B}
+	EndGlobalSection
+EndGlobal
